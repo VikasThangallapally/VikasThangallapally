@@ -194,7 +194,8 @@ SHAP • LIME • PDP • ICE • Grad-CAM
 
 # 🚀 Projects
 ## 🧠 Universal AI Agent Platform
-🔗 **GitHub Repository:** [Universal AI Agent Platform](https://github.com/VikasThangallapally)
+🔗 **GitHub Repository:** https://github.com/VikasThangallapally/Synaptra-Universal-AI--Agent
+🔗 **Live Demo:** https://synaptra-universal-ai-agent.vercel.app/
 
 **Tech Stack:**
 
